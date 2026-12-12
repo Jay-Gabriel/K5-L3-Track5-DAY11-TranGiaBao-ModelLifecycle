@@ -10,7 +10,7 @@
 
 - Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: T4. PSI_DAU_VAO 1.2862, TY_LE_KHOP 0.5663 và LECH_TY_LE_DUYET 0.3192 đều chạm mức dừng.
 - Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): TD-03 đổi sang đề B mà không báo chủ mô hình. PSI điểm thi tăng mạnh, tỷ lệ đề xuất duyệt lên 0.8688 trong khi khớp giảm. Nghi cùng điểm nay phản ánh năng lực khác. Cần so nhãn ở cùng dải điểm trước và sau quy đổi TD-04.
-- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: Ứng viên nữ, đặc biệt cần rà nhóm mới vào nghề sau TD-05. DI giảm từ 0.9898 xuống 0.8287. KTC 95% [0.71, 0.96] với 283 nữ còn chứa 0.80 nên chưa thể quy nguyên nhân cho giới.
+- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: Ứng viên nữ, đặc biệt cần rà nhóm mới vào nghề sau TD-05. DI giảm từ 0.9898 xuống 0.8287. Trong [báo cáo giám sát](../ket-qua/theo-doi.md), tỷ lệ có tối đa hai năm kinh nghiệm là 77% ở nữ và 20% ở nam. KTC 95% [0.71, 0.96] với 283 nữ còn chứa 0.80 nên chưa xác định được DI tổng thể nằm phía nào của mốc. Cần so tỷ lệ duyệt theo giới trong từng nhóm thâm niên để kiểm tra vai trò của cơ cấu hồ sơ.
 
 ## 3. Điều tra tháng 6
 
@@ -18,6 +18,8 @@
 - Nguyên nhân tìm thấy bằng `tai_hien.py --thang T6`: THAY_DOI_KHONG_DUYET. Cả 800 lượt dùng 0.58 thay cho 0.50 ở TD-01, không có phiếu thay đổi. Q04002 khớp mã băm và điểm 0.5534 nhưng chuyển từ duyệt sang từ chối. Tỷ lệ duyệt toàn tháng giảm từ 0.5288 xuống 0.4113.
 - Số hồ sơ bị đề xuất khác đi, và nhóm nào chịu nhiều hơn: 84 đề xuất bị lật. Nam nhiều hơn về số lượng (48), nữ chịu tỷ lệ cao hơn (36/268 ≈ 13.43% so với 48/532 ≈ 9.02%). Nhân viên vẫn duyệt 44 trong 84, cần xét lại cả 40 ca còn lại.
 - Thay đổi này lẽ ra phải qua ai, và phải ghi ở đâu: RR_AI rà tác động, KD kiểm định lại, UB_AI duyệt thay đổi lớn cấp 3 trước khi áp dụng. Lưu đề xuất, người ký, hiệu lực và phương án hoàn tác trong nhật ký thay đổi, cập nhật sổ cùng cấu hình ký số và ghi ngưỡng từng quyết định.
+
+**Khôi phục ngưỡng có đủ để mở lại?** [Chấm lại cùng 800 hồ sơ](../ket-qua/doi-chieu-nguong-t6.md) ở ngưỡng 0.50 làm số đề xuất duyệt tăng từ 329 lên 413. DI tăng từ 0.6169 lên 0.7569, vẫn dưới ngưỡng dừng 0.80. Vì vậy, cần duy trì xét tay và điều tra chênh lệch còn lại ngay cả khi đã sửa cấu hình.
 
 ## 4. Giám sát của con người
 
@@ -30,7 +32,7 @@
 ## 5. Đề xuất cho Ủy ban
 
 - Đề xuất (TIEP_TUC, TIEP_TUC_CO_DIEU_KIEN, TAM_DUNG hoặc KHOI_PHUC): TAM_DUNG
-- Ba việc phải làm, mỗi việc có người chịu và hạn: (1) CHU_HT ngắt đề xuất và bảo toàn log trong 1 giờ. (2) Trưởng nhóm tuyển dụng rà 84 hồ sơ và liên hệ ca cần sửa trong 48 giờ. (3) RR_AI trong 72 giờ trình UB_AI kết quả KD chạy lại cấu hình 0.50 đã ký, kiểm DI và độ khớp, chỉ mở lại sau khi hết mức dừng và được duyệt.
+- Ba việc phải làm, mỗi việc có người chịu và hạn: (1) CHU_HT ngắt đề xuất và bảo toàn log trong 1 giờ. (2) Trưởng nhóm tuyển dụng rà 84 hồ sơ và liên hệ ca cần sửa trong 48 giờ. (3) RR_AI trong 72 giờ trình UB_AI kết quả KD chạy lại cấu hình 0.50 đã ký, kèm phân tích DI theo thâm niên và kế hoạch khắc phục. Chỉ mở lại khi KD xác nhận cả bốn chỉ số đã ra khỏi mức dừng và UB_AI phê duyệt.
 
 ## 6. Đối chiếu ca thật
 

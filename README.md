@@ -13,6 +13,20 @@
 
 ---
 
+## Bài làm cá nhân · [Jay-Gabriel](TEAM.md)
+
+**Kiến nghị tạm dừng DriverFast 2.0.** Trong tháng 6, việc đổi ngưỡng chưa được duyệt làm thay đổi 84 đề xuất. [Đối chiếu trên cùng 800 hồ sơ](ket-qua/doi-chieu-nguong-t6.md) cho thấy ngay cả khi khôi phục ngưỡng, DI vẫn dưới 0.80.
+
+| Hạng mục | Bài làm và bằng chứng |
+|---|---|
+| A · Vòng đời mô hình | [Báo cáo](ngay-11/bao-cao-vong-doi.md) · [Nhật ký](ngay-11/nhat-ky-giam-sat.csv) · [Ghi chép và nguồn](ngay-11/lab-11.md) |
+| B · Kiểm định | [Giả thuyết và kết quả](ngay-11/lab-11-phan-b/tra-loi.md) |
+| C · Phần thưởng | [CBPE, conformal và ký số](ngay-11/lab-11-phan-c/tra-loi.md) |
+| Capstone | [Ma trận kiểm soát](capstone/khung-ai/ma-tran-kiem-soat.csv) · [Charter](capstone/van-hanh/charter-v0.md#vòng-đời-mô-hình) |
+| Cá nhân | [Phiếu ra lớp và bài FaceCheck](ngay-11/ca-nhan.md) |
+
+## Đề bài và hướng dẫn thực hành
+
 > **Ví dụ hư cấu.** CaseCo (công ty vận hành app đặt xe), mô hình DriverFast, 977 hồ sơ huấn luyện, 4.800 quyết định trong [`du-lieu/nhat-ky-van-hanh.csv`](du-lieu/nhat-ky-van-hanh.csv) và mọi tài liệu ở đó là giả lập. [`du-lieu/tom-tat-vong-doi-mo-hinh.md`](du-lieu/tom-tat-vong-doi-mo-hinh.md) là diễn giải để dạy học, **không phải văn bản pháp luật và không phải tư vấn pháp lý**.
 
 Ngày 10, Nhóm Kiểm định đề xuất DriverFast v2 và Ủy ban duyệt có điều kiện. Hôm nay mô hình **đi vào vận hành** và nhóm chịu trách nhiệm cho sáu tháng đầu. Nhóm đặt **bằng chứng cho năm cổng phê duyệt**, liệt kê những gì cần để **tái hiện một quyết định** từ tám tháng trước, đặt **ngưỡng cảnh báo và ngưỡng dừng** cho ba biểu đồ giám sát, rồi làm Lab: đăng ký mô hình vào sổ, đưa nó qua các cổng, đọc báo cáo giám sát sáu tháng, áp ngưỡng của chính mình, và điều tra một tháng mà **không biểu đồ trôi nào giải thích được**.

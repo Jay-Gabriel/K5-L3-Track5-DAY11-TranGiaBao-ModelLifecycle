@@ -1,4 +1,6 @@
-# Bản nháp cá nhân có AI hỗ trợ
+# Bài cá nhân · Ngày 11 · Jay-Gabriel
+
+Bài làm có sử dụng Codex để phân tích tình huống và soạn nội dung.
 
 ## Phiếu ra lớp trên giấy
 

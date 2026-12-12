@@ -11,4 +11,8 @@
 - [SEC, BNET Reject E-mail Messages](https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf), [NYDFS, tr. 6](https://www.dfs.ny.gov/system/files/documents/2021/03/rpt_202103_apple_card_investigation.pdf), [Fed/OCC, SR 11-7, tr. 11](https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107a1.pdf).
 - [Sổ](../ket-qua/so-mo-hinh.json), [giám sát](../ket-qua/theo-doi.csv), [mức](../ket-qua/canh-bao.md), [tái hiện T5, T6 và Q04002](../ket-qua/tai-hien.txt), [thay đổi](../du-lieu/nhat-ky-thay-doi.csv) và [phân quyền](../du-lieu/vai-tro.csv).
 - [Phần B](lab-11-phan-b/README.md) cung cấp số liệu bài đọc Wong và giả định tình huống EEOC. Tính lại trên [dữ liệu tuần](../du-lieu/epic-covid-canh-bao.csv). [Phần C](lab-11-phan-c/README.md) và các bảng phan-b, phan-c trong ket-qua là căn cứ thống kê.
-- Bản nháp do Codex hỗ trợ đọc nguồn, chạy script và soạn nội dung. Các hành động, thời hạn và ngưỡng là đề xuất cho mô phỏng. Đăng ký trước phần B ở commit 9b802df. Ngưỡng vận hành phần A được chọn sau khi xem dữ liệu và chỉ dùng hồi cứu.
+- [Đối chiếu ngưỡng T6](../ket-qua/doi-chieu-nguong-t6.md) tính lại số đề xuất theo giới từ cùng 800 điểm trong nhật ký vận hành. [Danh mục AI](../capstone/khung-ai/danh-muc-ai.csv) xác định vai trò của chủ hệ thống FaceCheck (A11).
+
+## Phương pháp và phạm vi hỗ trợ
+
+Codex hỗ trợ đọc nguồn, chạy script, phân tích kết quả và soạn bài. Các hành động, thời hạn và ngưỡng là đề xuất cho mô phỏng. Đăng ký trước phần B ở commit 9b802df. Ngưỡng vận hành phần A được chọn sau khi xem dữ liệu và chỉ dùng hồi cứu.
