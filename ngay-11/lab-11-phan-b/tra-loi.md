@@ -27,7 +27,7 @@
 
 - Điểm bắt đầu ước lượng của thay đổi ở T4 (mã quyết định): Q02406 (báo tăng Q02421, TD-03).
 - Điểm bắt đầu ước lượng của thay đổi ở T6 (mã quyết định): Q04107 (báo giảm Q04116).
-- Báo động không nối được với thay đổi nào trong nhật ký: Q01503 ở T2, ước khởi đầu Q01494, không có sự kiện tương ứng. T3 và T5 có TD-02 và TD-04/05 để điều tra. Cần đối chiếu riêng cột nguong khi thiếu bản ghi phê duyệt.
+- Báo động không nối được với thay đổi nào trong nhật ký: Q01503 ở T2, ước khởi đầu Q01494, không có sự kiện tương ứng. T3 và T5 có TD-02 và TD-04/05 để điều tra. T6 thiếu bản ghi phê duyệt nhưng cột nguong xác nhận thay đổi từ 0.50 sang 0.58.
 - Giải thích bằng ARL0: ARL₀ ≈ 465 quan sát mỗi phía theo chuẩn tham khảo của đề. Chuỗi 4.800 dài hơn 10 lần mốc này nên có thể báo giả ngay cả khi ổn định. Đây là xấp xỉ vì dữ liệu nhị phân và nền được ước lượng.
 
 ## 4 · Lực kiểm định của DI

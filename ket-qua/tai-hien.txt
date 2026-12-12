@@ -1,0 +1,18 @@
+Tháng T5: 800 quyết định · phiên bản 2.0 · ngưỡng trong nhật ký 0.50
+Thay đổi được ghi trong tháng: TD-04 (DU_LIEU_NGUON) Quy đổi điểm đề B về thang đề A trước khi đưa vào mô hình; TD-05 (NGHIEP_VU) Hợp tác với Hội Nữ lái xe: nhận hồ sơ ứng viên nữ mới vào nghề
+✓ mọi quyết định tái hiện được và dùng đúng phiên bản, ngưỡng đã duyệt
+Tháng T6: 800 quyết định · phiên bản 2.0 · ngưỡng trong nhật ký 0.58
+Thay đổi được ghi trong tháng: không có
+✗ 800 quyết định: ngưỡng đã dùng 0.58 khác ngưỡng được duyệt 0.50
+→ 84 hồ sơ bị đề xuất khác đi so với ngưỡng được duyệt (36 nữ, 48 nam); trong đó nhân viên vẫn duyệt 44 hồ sơ.
+  ví dụ: Q04002, Q04010, Q04023
+Quyết định Q04002 · tháng T6 · hồ sơ H01860
+  đầu vào lúc đó: điểm bài kiểm tra 75, vi phạm 0, kinh nghiệm 4, XE_MAY
+  mô hình đề xuất TU_CHOI (điểm 0.5534, ngưỡng 0.58); nhân viên quyết định cuối: DUYET
+  ✓ phiên bản 2.0 đã được duyệt vào vận hành
+  ✓ mô hình đang lưu khớp mã băm đã đăng ký (2d8267ed)
+  ✓ tính lại điểm: 0.5534; nhật ký ghi 0.5534
+  ✗ ngưỡng đã dùng 0.58 khác ngưỡng được duyệt 0.50; nhật ký thay đổi KHÔNG có dòng nào về ngưỡng
+  → với ngưỡng được duyệt 0.50, đề xuất sẽ là DUYET
+
+Có điểm không hợp lệ: xem các dòng ✗.
