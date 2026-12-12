@@ -1,10 +1,10 @@
 # Bài cá nhân · Ngày 11 · Jay-Gabriel
 
-Bài làm có sử dụng Codex để phân tích tình huống và soạn nội dung.
+Tôi sử dụng Codex để phân tích tình huống và soạn nội dung.
 
 ## Phiếu ra lớp trên giấy
 
-Tỷ lệ duyệt giảm 15% trong hai tuần dù cơ cấu hồ sơ ổn định chưa đủ để kết luận trôi khái niệm. Trước tiên đối chiếu phiên bản, mã băm, ngưỡng và quy tắc thực thi với sổ cùng nhật ký thay đổi. Chạy lại mẫu trước và sau điểm gãy bằng cấu hình đã duyệt. Nếu khớp, kiểm tra ý nghĩa trường nguồn và so kết quả có nhãn ở cùng mức điểm.
+Tỷ lệ duyệt giảm 15% trong hai tuần dù cơ cấu hồ sơ ổn định chưa đủ để kết luận trôi khái niệm. Trước tiên, tôi sẽ đối chiếu phiên bản, mã băm, ngưỡng và quy tắc thực thi với sổ cùng nhật ký thay đổi. Sau đó, tôi sẽ chạy lại một mẫu hồ sơ trước và sau thời điểm tỷ lệ duyệt bắt đầu giảm bằng cấu hình đã duyệt. Nếu kết quả khớp nhật ký, tôi sẽ kiểm tra xem cách tính các trường đầu vào có thay đổi không và so sánh kết quả thực tế ở cùng mức điểm khi có nhãn.
 
 ## Bài LMS · FaceCheck trước ca làm
 

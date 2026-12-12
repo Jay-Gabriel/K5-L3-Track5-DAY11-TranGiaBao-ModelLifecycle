@@ -19,7 +19,7 @@
 - Số hồ sơ bị đề xuất khác đi, và nhóm nào chịu nhiều hơn: 84 đề xuất bị lật. Nam nhiều hơn về số lượng (48), nữ chịu tỷ lệ cao hơn (36/268 ≈ 13.43% so với 48/532 ≈ 9.02%). Nhân viên vẫn duyệt 44 trong 84, cần xét lại cả 40 ca còn lại.
 - Thay đổi này lẽ ra phải qua ai, và phải ghi ở đâu: RR_AI rà tác động, KD kiểm định lại, UB_AI duyệt thay đổi lớn cấp 3 trước khi áp dụng. Lưu đề xuất, người ký, hiệu lực và phương án hoàn tác trong nhật ký thay đổi, cập nhật sổ cùng cấu hình ký số và ghi ngưỡng từng quyết định.
 
-**Khôi phục ngưỡng có đủ để mở lại?** [Chấm lại cùng 800 hồ sơ](../ket-qua/doi-chieu-nguong-t6.md) ở ngưỡng 0.50 làm số đề xuất duyệt tăng từ 329 lên 413. DI tăng từ 0.6169 lên 0.7569, vẫn dưới ngưỡng dừng 0.80. Vì vậy, cần duy trì xét tay và điều tra chênh lệch còn lại ngay cả khi đã sửa cấu hình.
+**Khôi phục ngưỡng có đủ để mở lại?** [Chấm lại cùng 800 hồ sơ](../ket-qua/doi-chieu-nguong-t6.md) ở ngưỡng 0.50 làm số đề xuất duyệt tăng từ 329 lên 413. DI tăng từ 0.6169 lên 0.7569, vẫn dưới ngưỡng dừng 0.80. Vì vậy, tôi đề nghị tiếp tục xét duyệt thủ công và điều tra chênh lệch còn lại ngay cả khi đã sửa cấu hình.
 
 ## 4. Giám sát của con người
 

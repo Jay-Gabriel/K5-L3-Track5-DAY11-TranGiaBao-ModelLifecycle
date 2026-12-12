@@ -10,5 +10,5 @@ Lớp L3 Track 5. Bài cá nhân, chưa có nhóm đọc chéo.
 
 ### @Jay-Gabriel
 
-- Phần việc có Codex hỗ trợ soạn và chạy thử gồm tái hiện Q04002, kiểm tra ngưỡng, đối chiếu báo cáo và cập nhật Charter từ VinStaff Ngày 10.
-- Bài học từ Q04002 là cần lưu cả ngưỡng thực thi theo từng quyết định vì cùng trọng số và điểm vẫn có thể cho hai đề xuất trái nhau.
+- Tôi dùng Codex để tái hiện quyết định Q04002, kiểm tra ngưỡng, đối chiếu số liệu và cập nhật Charter từ bài Ngày 10 của VinStaff.
+- Từ Q04002, tôi thấy chỉ lưu phiên bản mô hình và điểm là chưa đủ. Với cùng điểm 0.5534, ngưỡng 0.50 cho kết quả duyệt còn 0.58 lại cho kết quả từ chối. Vì vậy, tôi đề xuất lưu ngưỡng thực tế của từng quyết định.

@@ -2,9 +2,9 @@
 
 ## Ba câu
 
-- Tháng 3 và tháng 4 đều có PSI cao. Vì sao nhóm xử lý hai tháng khác nhau: T3 có PSI kinh nghiệm 0.1738 sau TD-02 nhưng khớp 0.6850 nên điều tra cơ cấu tuyển mới. T4 đổi đề theo TD-03, PSI điểm 1.2862 và khớp chỉ 0.5663 nên phải dừng để kiểm tra lại ý nghĩa điểm.
+- Tháng 3 và tháng 4 đều có PSI cao. Vì sao nhóm xử lý hai tháng khác nhau: Ở T3, tôi chọn điều tra cơ cấu tuyển mới vì PSI kinh nghiệm lên 0.1738 sau TD-02 nhưng tỷ lệ khớp vẫn đạt 0.6850. T4 đổi đề theo TD-03, PSI điểm 1.2862 và khớp chỉ 0.5663 nên phải dừng để kiểm tra lại ý nghĩa điểm.
 - Tháng 6 không có biểu đồ trôi nào giải thích được tỷ lệ duyệt giảm. Điều gì trong vết kiểm toán đã giải thích, và nếu không có sổ đăng ký thì sao: Q04002 có điểm 0.5534, nằm giữa ngưỡng duyệt 0.50 và ngưỡng chạy 0.58. Sổ và TD-01 xác nhận cấu hình được phép, còn nhật ký thay đổi không có lần duyệt mới. Thiếu sổ sẽ khó chứng minh đúng bản trọng số và phân biệt sửa mô hình với đổi ngưỡng.
-- Một ngưỡng nhóm đặt ở chu trình 3 mà sau Lab nhóm muốn sửa, và vì sao: Đề xuất thử nâng cảnh báo khớp từ 0.65 lên 0.66 trên dữ liệu kỳ tới, giữ dừng 0.60. T5 đã xuống 0.6400 so với nền 0.69, nên cần kiểm tra liệu cảnh báo sớm hơn có giúp giảm số hồ sơ phải rà lại. Chỉ thay sau kiểm định độc lập, giữ nguyên sáu tháng đã báo cáo.
+- Một ngưỡng nhóm đặt ở chu trình 3 mà sau Lab nhóm muốn sửa, và vì sao: Tôi đề xuất thử nâng ngưỡng cảnh báo tỷ lệ khớp từ 0.65 lên 0.66 trên dữ liệu kỳ tới, giữ dừng 0.60. T5 đã xuống 0.6400 so với nền 0.69, nên cần kiểm tra liệu cảnh báo sớm hơn có giúp giảm số hồ sơ phải rà lại. Chỉ thay sau kiểm định độc lập, giữ nguyên sáu tháng đã báo cáo.
 
 ## Nguồn đã kiểm lại
 
@@ -15,4 +15,4 @@
 
 ## Phương pháp và phạm vi hỗ trợ
 
-Codex hỗ trợ đọc nguồn, chạy script, phân tích kết quả và soạn bài. Các hành động, thời hạn và ngưỡng là đề xuất cho mô phỏng. Đăng ký trước phần B ở commit 9b802df. Ngưỡng vận hành phần A được chọn sau khi xem dữ liệu và chỉ dùng hồi cứu.
+Tôi dùng Codex để đọc nguồn, chạy script, phân tích kết quả và soạn bài. Các hành động, thời hạn và ngưỡng là đề xuất cho mô phỏng. Đăng ký trước phần B ở commit 9b802df. Ngưỡng vận hành phần A được chọn sau khi xem dữ liệu và chỉ dùng hồi cứu.
