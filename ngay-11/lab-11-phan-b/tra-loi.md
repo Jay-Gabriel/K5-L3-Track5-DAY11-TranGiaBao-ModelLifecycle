@@ -6,10 +6,10 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Bốn phân phối đầu vào như tập kiểm định | Ít nhất một phân phối đổi | 0,01 mỗi tháng | Một phía phải của PSI lớn nhất |
+| Đặc trưng × tháng | Phân phối ô như gốc | Phân phối khác gốc | 0,05 thô và cho họ 24 phép (FWER Bonferroni, FDR BH) | Hai chiều thay đổi, đuôi phải χ² |
+| Tỷ lệ duyệt theo thời gian | Xác suất duyệt giữ ở nền T1–T2 | Xác suất tăng hoặc giảm kéo dài | Không có α cố định cho chuỗi, dùng k=0,5 và h=5, ARL₀ ≈465 mỗi phía theo đề | Hai phía |
+| DI giới tính tháng t | DI = 0,91 | DI < 0,91 | 0,05 khi tính lực 80% | Một phía trái, kèm KTC hai phía 95% so với mốc 0,80 |
 
 ## 1 · PSI dưới H0
 
